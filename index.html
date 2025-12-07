@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Memory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sonic Memory</h1>
+            <p class="subtitle">Listen. Remember. Repeat.</p>
+        </header>
+
+        <div class="game-board">
+            <div class="pads-container">
+                <button class="pad" data-note="C" aria-label="Note C"><span>C</span></button>
+                <button class="pad" data-note="D" aria-label="Note D"><span>D</span></button>
+                <button class="pad" data-note="E" aria-label="Note E"><span>E</span></button>
+                <button class="pad" data-note="G" aria-label="Note G"><span>G</span></button>
+                <button class="pad" data-note="A" aria-label="Note A"><span>A</span></button>
+            </div>
+
+        </div>
+
+        <div class="game-controls">
+            <div class="score-display">
+                <span class="label">SCORE</span>
+                <span id="score-value">0</span>
+            </div>
+            <button id="start-btn" class="control-btn">START</button>
+            <button id="export-btn" class="control-btn"
+                style="background: linear-gradient(135deg, #475569, #334155); display: none;">EXPORT</button>
+            <div id="message-display" class="message">Press Start</div>
+        </div>
+    </div>
+
+    <div class="settings-container">
+        <label for="max-length">Max Length:</label>
+        <select id="max-length">
+            <option value="5">5</option>
+            <option value="8">8</option>
+            <option value="10">10</option>
+            <option value="15">15</option>
+            <option value="Infinity" selected>Unlimited</option>
+        </select>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
